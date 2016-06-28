@@ -15,4 +15,7 @@ fav = favorites(fav, actions.toggleFavorite(2));
 assert.deepEqual(fav, [2]);
 fav = favorites(fav, actions.toggleFavorite(2));
 assert.deepEqual(fav, []);
+var reset = filters(f, actions.resetFilters());
+assert.strictEqual(reset.sort, 'price-asc');   // reset restores defaults
+assert.strictEqual(reset.type, 'any');
 console.log('reducers ok');
