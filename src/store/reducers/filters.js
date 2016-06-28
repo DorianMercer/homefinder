@@ -9,7 +9,7 @@ function filters(state, action) {
         case T.SET_MIN_BEDS: return Object.assign({}, state, { minBeds: action.value });
         case T.SET_TYPE: return Object.assign({}, state, { type: action.value });
         case T.SET_SORT: return Object.assign({}, state, { sort: action.value });
-        case T.RESET_FILTERS: return {};
+        case T.RESET_FILTERS: return initial;
         default: return state;
     }
 }
