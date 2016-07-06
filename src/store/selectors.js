@@ -15,4 +15,8 @@ function selectFilteredListings(state) {
     return list.slice().sort(cmp);
 }
 
-module.exports = { selectFilteredListings: selectFilteredListings };
+function isFavorite(state, id) {
+    return state.favorites.indexOf(id) >= 0;
+}
+
+module.exports = { selectFilteredListings: selectFilteredListings, isFavorite: isFavorite };
