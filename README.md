@@ -30,14 +30,10 @@ test/     node tests for the store
 
 ## Screenshots
 
-| Listings | Listing detail |
-|----------|----------------|
-| ![Listings](docs/screenshots/listings.png) | ![Detail](docs/screenshots/detail.png) |
+| Listings | Detail |
+| --- | --- |
+| ![listings](docs/screenshots/listings.png) | ![detail](docs/screenshots/detail.png) |
 
-| Filters applied | Favourites |
-|-----------------|------------|
-| ![Filters](docs/screenshots/filters.png) | ![Favourites](docs/screenshots/favorites.png) |
-
-### State & data flow
-
-![Data flow](docs/screenshots/data-flow.png)
+| Filters | Favorites |
+| --- | --- |
+| ![filters](docs/screenshots/filters.png) | ![favorites](docs/screenshots/favorites.png) |
